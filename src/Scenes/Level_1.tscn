@@ -1,0 +1,360 @@
+[gd_scene load_steps=40 format=4 uid="uid://bsymedkcubps3"]
+
+[ext_resource type="Texture2D" uid="uid://40jgkm4oqp00" path="res://src/assets/Pixel Adventure 1/Free/Background/Blue.png" id="1_rbgyq"]
+[ext_resource type="Texture2D" uid="uid://cx53pny2ebom8" path="res://src/assets/fondo_1.png" id="1_rct2u"]
+[ext_resource type="Texture2D" uid="uid://cqxs8xgatafrr" path="res://src/assets/Pixel Adventure 1/Free/Background/Gray.png" id="2_ovhok"]
+[ext_resource type="Texture2D" uid="uid://b5kj6wepnbkay" path="res://src/assets/Pixel Adventure 1/Free/Background/Brown.png" id="3_hachy"]
+[ext_resource type="Texture2D" uid="uid://dgf5sqm4ig61a" path="res://src/assets/Pixel Adventure 1/Free/Background/Green.png" id="4_uinmr"]
+[ext_resource type="Texture2D" uid="uid://bu3nbfxsoscji" path="res://src/assets/Pixel Adventure 1/Free/Background/Pink.png" id="5_hf8ig"]
+[ext_resource type="Texture2D" uid="uid://bo6kpjj6f64ni" path="res://src/assets/Pixel Adventure 1/Free/Background/Purple.png" id="6_tdpha"]
+[ext_resource type="Texture2D" uid="uid://d0upfmmj7k2mr" path="res://src/assets/Pixel Adventure 1/Free/Background/Yellow.png" id="7_45aoo"]
+[ext_resource type="Texture2D" uid="uid://bu5m3asiap50c" path="res://src/assets/Rocky Roads/Backgrounds/trees.png" id="8_45aoo"]
+[ext_resource type="Texture2D" uid="uid://cdlpi6o5dw87" path="res://src/assets/Pixel Adventure 1/Free/Terrain/Terrain (16x16).png" id="8_l7raq"]
+[ext_resource type="Texture2D" uid="uid://3xee13uen54p" path="res://src/assets/Rocky Roads/Backgrounds/clouds.png" id="9_l7raq"]
+[ext_resource type="PackedScene" uid="uid://dlxr5ttcdviju" path="res://src/Scenes/Jugador.tscn" id="9_ovhok"]
+[ext_resource type="Texture2D" uid="uid://sxk8snjv074g" path="res://src/assets/Rocky Roads/Deco/tree.png" id="11_1xdrs"]
+[ext_resource type="PackedScene" uid="uid://q77v2y04d0gm" path="res://src/Scenes/Enemy_bird.tscn" id="11_hf8ig"]
+[ext_resource type="Texture2D" uid="uid://b45uk5m736tsx" path="res://src/assets/Rocky Roads/Deco/tree_trunk.png" id="12_t3lfs"]
+[ext_resource type="PackedScene" uid="uid://qn8yfb5kjqv7" path="res://src/Scenes/Proyectil_enemigo.tscn" id="12_tdpha"]
+[ext_resource type="Texture2D" uid="uid://bt1ffixd15cbr" path="res://src/assets/Rocky Roads/Deco/clouds.png" id="13_4te56"]
+[ext_resource type="Texture2D" uid="uid://c7d1c68icrdkn" path="res://src/assets/Pixel Adventure 1/Free/Menu/Levels/01.png" id="14_t3lfs"]
+[ext_resource type="AudioStream" uid="uid://bq4cbtlyycgh3" path="res://src/music/basico.mp3" id="19_4te56"]
+[ext_resource type="PackedScene" uid="uid://i8wu3043pvx6" path="res://src/Scenes/Moneda.tscn" id="20_p4pak"]
+[ext_resource type="PackedScene" uid="uid://cr1d5j4qa84fg" path="res://src/Scenes/corazones.tscn" id="20_rct2u"]
+[ext_resource type="PackedScene" uid="uid://nk6bmh6dsqjh" path="res://MonedasUI.tscn" id="22_iu0ew"]
+[ext_resource type="PackedScene" uid="uid://bkdd37pby7ys6" path="res://ControlesMovil.tscn" id="22_k6yig"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c52e3"]
+texture = ExtResource("1_rbgyq")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ictci"]
+texture = ExtResource("2_ovhok")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gdket"]
+texture = ExtResource("3_hachy")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_60smn"]
+texture = ExtResource("4_uinmr")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1hbgi"]
+texture = ExtResource("5_hf8ig")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j0med"]
+texture = ExtResource("6_tdpha")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y3e1w"]
+texture = ExtResource("7_45aoo")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a6kdv"]
+texture = ExtResource("8_45aoo")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1xdrs"]
+texture = ExtResource("9_l7raq")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_nvjuj"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_c52e3")
+sources/1 = SubResource("TileSetAtlasSource_ictci")
+sources/2 = SubResource("TileSetAtlasSource_gdket")
+sources/3 = SubResource("TileSetAtlasSource_60smn")
+sources/4 = SubResource("TileSetAtlasSource_1hbgi")
+sources/5 = SubResource("TileSetAtlasSource_j0med")
+sources/6 = SubResource("TileSetAtlasSource_y3e1w")
+sources/7 = SubResource("TileSetAtlasSource_a6kdv")
+sources/8 = SubResource("TileSetAtlasSource_1xdrs")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8f0be"]
+texture = ExtResource("8_l7raq")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.17985916, 0, 0.5395775, -0.35971832, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -0.17985725, -8, 0.17985916)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 0, -8, 0.17985916, 8, -8, 8)
+1:1/0 = 0
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.17985916, -8, 8, -8, 8, 8, 0.35971832, 8)
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 0.17985916, 8, 0.17985916, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.17985916, -0.71943474, -0.17985916, -8, 8, -8, 8, 8, -8, 8, -8, -0.35971642)
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+6:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:8/0 = 0
+7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:8/0 = 0
+8:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ht5l8"]
+texture = ExtResource("11_1xdrs")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rct2u"]
+texture = ExtResource("12_t3lfs")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p4pak"]
+texture = ExtResource("13_4te56")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4te56"]
+texture = ExtResource("14_t3lfs")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_c52e3"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_8f0be")
+sources/1 = SubResource("TileSetAtlasSource_ht5l8")
+sources/2 = SubResource("TileSetAtlasSource_rct2u")
+sources/3 = SubResource("TileSetAtlasSource_p4pak")
+sources/4 = SubResource("TileSetAtlasSource_4te56")
+
+[node name="Level_1" type="Node2D"]
+
+[node name="Mundo_1" type="Node2D" parent="."]
+
+[node name="BackgroundImage" type="Sprite2D" parent="Mundo_1"]
+position = Vector2(239.62498, 135.00002)
+scale = Vector2(0.29475912, 0.24414061)
+texture = ExtResource("1_rct2u")
+
+[node name="Background" type="TileMapLayer" parent="Mundo_1"]
+visible = false
+tile_map_data = PackedByteArray("AAD/////AAAAAAAAAAD//wAAAAAAAAAAAAD//wEAAAAAAAAAAAD//wIAAAAAAAAAAAD//wMAAAAAAAAAAAD//wQAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAABAP//AAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAAAAAAAAAABAAMAAAAAAAAAAAABAAQAAAAAAAAAAAACAP//AAAAAAAAAAACAAAAAAAAAAAAAAACAAEAAAAAAAAAAAACAAIAAAAAAAAAAAACAAMAAAAAAAAAAAACAAQAAAAAAAAAAAADAP//AAAAAAAAAAADAAAAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAADAAMAAAAAAAAAAAADAAQAAAAAAAAAAAAEAP//AAAAAAAAAAAEAAAAAAAAAAAAAAAEAAEAAAAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAAAAAAAAAAAEAAQAAAAAAAAAAAAFAP//AAAAAAAAAAAFAAAAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAAAAAAAAAAAFAAQAAAAAAAAAAAAGAP//AAAAAAAAAAAGAAAAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAAAAAAAAAAAGAAQAAAAAAAAAAAAHAP//AAAAAAAAAAAHAAAAAAAAAAAAAAAHAAEAAAAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAAAAAAAAAAAHAAQAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_nvjuj")
+
+[node name="Foreground" type="TileMapLayer" parent="Mundo_1"]
+position = Vector2(2, -18)
+tile_map_data = PackedByteArray("AAAAAAIAAAAAAAEAAAAAAAMAAAAAAAEAAAAAAAQAAAAAAAEAAAAAAAUAAAAAAAEAAAAAAAYAAAAAAAEAAAAAAAcAAAAAAAEAAAAAAAgAAAAAAAEAAAAAAAkAAAAAAAEAAAAAAAoAAAAAAAEAAAAAAAsAAAAAAAEAAAAAAAwAAAAAAAEAAAAAAA0AAAAAAAEAAAAAAA4AAAAAAAEAAAAAAA8AAAAAAAEAAAAAABAAAAAAAAEAAAAAAAEAAAAAAAAAAAAAABEAAAAAAAIAAAABAAEAAAABAAAAAAACAAEAAAABAAAAAAADAAEAAAABAAAAAAAEAAEAAAABAAAAAAAFAAEAAAABAAAAAAAGAAEAAAABAAAAAAAHAAEAAAABAAAAAAAIAAEAAAABAAAAAAAJAAEAAAABAAAAAAAKAAEAAAABAAAAAAALAAEAAAABAAAAAAAMAAEAAAABAAAAAAANAAEAAAABAAAAAAAOAAEAAAABAAAAAAAPAAEAAAABAAAAAAAQAAEAAAABAAAAAAARAAEAAAABAAAAAAASAAEAAAABAAAAAAATAAEAAAABAAAAAAAUAAEAAAABAAAAAAAVAAEAAAABAAAAAAAWAAEAAAABAAAAAAAXAAEAAAABAAAAAAAYAAEAAAABAAAAAAAZAAEAAAABAAAAAAAaAAEAAAABAAAAAAAbAAEAAAABAAAAAAAcAAEAAAABAAAAAAAdAAEAAAACAAAAAAAdAAIAAAACAAEAAAAdAAMAAAACAAEAAAAdAAQAAAACAAEAAAAdAAUAAAACAAEAAAAdAAYAAAACAAEAAAAdAAcAAAACAAEAAAAdAAgAAAACAAEAAAAdAAkAAAACAAEAAAAdAAoAAAACAAEAAAAdAAsAAAACAAEAAAAdAAwAAAACAAEAAAAdAA0AAAACAAEAAAAdAA4AAAACAAEAAAAdAA8AAAACAAEAAAAdABAAAAACAAEAAAAdABEAAAACAAIAAAAFAAMAAwAAAAAAAAAGAAMAAwABAAAAAAAHAAMAAwACAAAAAAAIAAMAAwADAAAAAAAUAAQAAwAAAAIAAAAVAAQAAwABAAIAAAAWAAQAAwACAAIAAAAXAAQAAwADAAIAAAAcAAQAAwABAAEAAAAbAAQAAwAAAAEAAAAcAAIABAAAAAAAAAACABAAAgAAAAAAAAADAA4AAQAAAAAAAAAEAA4AAQABAAAAAAAEAA8AAQABAAEAAAAEABAAAQABAAIAAAAFAA4AAQACAAAAAAAFAA8AAQACAAEAAAAFABAAAQACAAIAAAAHABAAAgAAAAAAAAAWAA4AAQAAAAAAAAAXAA4AAQABAAAAAAAXAA8AAQABAAEAAAAXABAAAQABAAIAAAAYAA4AAQACAAAAAAAYAA8AAQACAAEAAAAYABAAAQACAAIAAAAbAA4AAQAAAAAAAAAcAA4AAQABAAAAAAAcAA8AAQABAAEAAAAcABAAAQABAAIAAAABABEAAAAGAAAAAAACABEAAAAHAAAAAAADAA8AAQAAAAEAAAADABEAAAAHAAAAAAAEABEAAAAHAAAAAAAFABEAAAAHAAAAAAAGABEAAAAHAAAAAAAHABEAAAAHAAAAAAAIABEAAAAHAAAAAAAJABEAAAAHAAAAAAAKABEAAAAHAAAAAAALABEAAAAHAAAAAAAMABEAAAAHAAAAAAANABEAAAAHAAAAAAAOABEAAAAHAAAAAAAPABEAAAAHAAAAAAAQABEAAAAHAAAAAAARABEAAAAHAAAAAAASABEAAAAHAAAAAAATABEAAAAHAAAAAAAUABEAAAAHAAAAAAAVABEAAAAHAAAAAAAWAA8AAQAAAAEAAAAWABEAAAAHAAAAAAAXABEAAAAHAAAAAAAYABEAAAAHAAAAAAAZABEAAAAHAAAAAAAaABEAAAAHAAAAAAAbAA8AAQAAAAEAAAAbABEAAAAHAAAAAAAcABEAAAAIAAAAAAA=")
+tile_set = SubResource("TileSet_c52e3")
+
+[node name="suelo" type="Node" parent="Mundo_1"]
+
+[node name="Jugador" parent="." instance=ExtResource("9_ovhok")]
+position = Vector2(228, 243)
+scale = Vector2(1.2, 1.2)
+
+[node name="Ave" parent="." instance=ExtResource("11_hf8ig")]
+position = Vector2(217, 25)
+scale = Vector2(1.2, 1.2)
+escena_proyectil_enemigo = ExtResource("12_tdpha")
+escena_moneda = ExtResource("20_p4pak")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="LabelGolpes" type="Label" parent="CanvasLayer"]
+offset_left = 17.0
+offset_top = 12.0
+offset_right = 57.0
+offset_bottom = 35.0
+
+[node name="Corazones" parent="CanvasLayer" instance=ExtResource("20_rct2u")]
+offset_left = 381.0
+offset_top = 13.0
+offset_right = 418.0
+offset_bottom = 39.0
+
+[node name="MonedasUI" parent="CanvasLayer" instance=ExtResource("22_iu0ew")]
+offset_left = 61.0
+offset_top = 11.0
+offset_right = 105.0
+offset_bottom = 43.0
+
+[node name="CanvasLayer" parent="CanvasLayer" instance=ExtResource("22_k6yig")]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("19_4te56")
+volume_db = -23.223
+pitch_scale = 0.96
+autoplay = true

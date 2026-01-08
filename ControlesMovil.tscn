@@ -1,0 +1,88 @@
+[gd_scene load_steps=6 format=3 uid="uid://bkdd37pby7ys6"]
+
+[ext_resource type="Script" uid="uid://cmk1453pcejtf" path="res://ControlesMovil.gd" id="1_1ploa"]
+[ext_resource type="Texture2D" uid="uid://ddgfyiiagnh22" path="res://src/assets/izquierda.png" id="2_oain0"]
+[ext_resource type="Texture2D" uid="uid://bfuua8vbjledn" path="res://src/assets/derecha.png" id="3_o0j28"]
+[ext_resource type="Texture2D" uid="uid://dtsu61pfp1cwa" path="res://src/assets/saltar.png" id="4_vq1x8"]
+[ext_resource type="Texture2D" uid="uid://ctnx4u6syhsix" path="res://src/assets/disparar.png" id="5_mtr2m"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_1ploa")
+
+[node name="ButtonIzquierda" type="TextureButton" parent="Control"]
+self_modulate = Color(1, 1, 1, 0.19607843)
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 0
+offset_left = 10.0
+offset_top = -53.0
+offset_right = 60.0
+offset_bottom = -13.0
+mouse_filter = 1
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("2_oain0")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ButtonDerecha" type="TextureButton" parent="Control"]
+self_modulate = Color(1, 1, 1, 0.19607843)
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 0
+offset_left = 72.0
+offset_top = -53.0
+offset_right = 122.0
+offset_bottom = -13.0
+mouse_filter = 1
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("3_o0j28")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ButtonSaltar" type="TextureButton" parent="Control"]
+self_modulate = Color(1, 1, 1, 0.19607843)
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 0
+offset_left = 417.0
+offset_top = -53.0
+offset_right = 457.0
+offset_bottom = -13.0
+mouse_filter = 1
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("4_vq1x8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ButtonDisparar" type="TextureButton" parent="Control"]
+self_modulate = Color(1, 1, 1, 0.19607843)
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 0
+offset_left = 353.0
+offset_top = -53.0
+offset_right = 393.0
+offset_bottom = -13.0
+mouse_filter = 1
+action_mode = 0
+keep_pressed_outside = true
+texture_normal = ExtResource("5_mtr2m")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="button_down" from="Control/ButtonIzquierda" to="Control" method="_on_button_izquierda_button_down"]
+[connection signal="button_up" from="Control/ButtonIzquierda" to="Control" method="_on_button_izquierda_button_up"]
+[connection signal="button_down" from="Control/ButtonDerecha" to="Control" method="_on_button_derecha_button_down"]
+[connection signal="button_up" from="Control/ButtonDerecha" to="Control" method="_on_button_derecha_button_up"]
+[connection signal="button_down" from="Control/ButtonSaltar" to="Control" method="_on_button_saltar_button_down"]
+[connection signal="button_up" from="Control/ButtonSaltar" to="Control" method="_on_button_saltar_button_up"]
+[connection signal="button_down" from="Control/ButtonDisparar" to="Control" method="_on_button_disparar_button_down"]
+[connection signal="button_up" from="Control/ButtonDisparar" to="Control" method="_on_button_disparar_button_up"]

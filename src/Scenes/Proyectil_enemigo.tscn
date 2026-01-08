@@ -1,0 +1,101 @@
+[gd_scene load_steps=9 format=3 uid="uid://qn8yfb5kjqv7"]
+
+[ext_resource type="Script" uid="uid://baqwv5iojwawk" path="res://src/scripts/ProyectilEnemigo.gd" id="1_qg27d"]
+[ext_resource type="Texture2D" uid="uid://g0vlbo5d6edq" path="res://src/assets/popv1o.png" id="2_qg27d"]
+
+[sub_resource type="Animation" id="Animation_g0pqu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_qg27d"]
+resource_name = "hedor"
+length = 0.513
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.12811062, 0.25622123, 0.38433185),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+
+[sub_resource type="Animation" id="Animation_6m86w"]
+resource_name = "idle"
+length = 0.1275
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_eabyw"]
+resource_name = "romperse_2"
+length = 3.0
+step = 1.181
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.0093985, 2.3382092, 2.6670198),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6m86w"]
+_data = {
+&"RESET": SubResource("Animation_g0pqu"),
+&"hedor": SubResource("Animation_qg27d"),
+&"idle": SubResource("Animation_6m86w"),
+&"romperse_2": SubResource("Animation_eabyw")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qg27d"]
+size = Vector2(13, 8)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_qg27d")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(2, 1)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_qg27d")
+hframes = 5
+frame = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_6m86w")
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1.5, 2)
+shape = SubResource("RectangleShape2D_qg27d")
+
+[node name="proyectil_enemigo" type="Node" parent="CollisionShape2D"]

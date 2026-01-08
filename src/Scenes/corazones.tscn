@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3 uid="uid://cr1d5j4qa84fg"]
+
+[ext_resource type="Texture2D" uid="uid://bmyprf0dbajb4" path="res://src/assets/Rocky Roads/Objects/corazon.png" id="1_bxydc"]
+[ext_resource type="Script" uid="uid://d288dryk0whtw" path="res://src/scripts/corazones.gd" id="1_v1q4c"]
+
+[node name="Corazones" type="Control" groups=["corazones"]]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_v1q4c")
+
+[node name="Contenedor_corazones" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 71.0
+offset_bottom = 20.0
+
+[node name="corazon1" type="TextureRect" parent="Contenedor_corazones"]
+layout_mode = 2
+texture = ExtResource("1_bxydc")
+expand_mode = 2
+
+[node name="corazon2" type="TextureRect" parent="Contenedor_corazones"]
+layout_mode = 2
+texture = ExtResource("1_bxydc")
+expand_mode = 2
+
+[node name="corazon3" type="TextureRect" parent="Contenedor_corazones"]
+layout_mode = 2
+texture = ExtResource("1_bxydc")
+expand_mode = 2

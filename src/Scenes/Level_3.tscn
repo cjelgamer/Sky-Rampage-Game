@@ -1,0 +1,329 @@
+[gd_scene load_steps=27 format=4 uid="uid://c844bdi0nnan8"]
+
+[ext_resource type="Script" uid="uid://586hnhk4axc5" path="res://src/Scenes/Level_3.gd" id="1_6omsj"]
+[ext_resource type="Texture2D" uid="uid://bu3nbfxsoscji" path="res://src/assets/Pixel Adventure 1/Free/Background/Pink.png" id="1_20jtq"]
+[ext_resource type="Texture2D" uid="uid://bo6kpjj6f64ni" path="res://src/assets/Pixel Adventure 1/Free/Background/Purple.png" id="2_cwntf"]
+[ext_resource type="Texture2D" uid="uid://6camlpan85q7" path="res://src/assets/fondo3.png" id="2_emped"]
+[ext_resource type="Texture2D" uid="uid://cdlpi6o5dw87" path="res://src/assets/Pixel Adventure 1/Free/Terrain/Terrain (16x16).png" id="3_fxlcd"]
+[ext_resource type="Texture2D" uid="uid://biioykgaaqp8m" path="res://src/assets/Rocky Roads/Objects/cloud_platforms.png" id="4_i406s"]
+[ext_resource type="Texture2D" uid="uid://13xxudnpgqln" path="res://src/assets/Rocky Roads/Objects/sign.png" id="5_is5tu"]
+[ext_resource type="PackedScene" uid="uid://cukb47vn62q71" path="res://src/Scenes/Enemy_bat.tscn" id="6_1at5k"]
+[ext_resource type="Texture2D" uid="uid://dt1alkyy3sh47" path="res://src/assets/Pixel Adventure 1/Free/Menu/Levels/03.png" id="6_a10u3"]
+[ext_resource type="PackedScene" uid="uid://qn8yfb5kjqv7" path="res://src/Scenes/Proyectil_enemigo.tscn" id="7_1at5k"]
+[ext_resource type="PackedScene" uid="uid://q77v2y04d0gm" path="res://src/Scenes/Enemy_bird.tscn" id="7_a10u3"]
+[ext_resource type="PackedScene" uid="uid://dlxr5ttcdviju" path="res://src/Scenes/Jugador.tscn" id="8_1idd8"]
+[ext_resource type="PackedScene" uid="uid://i8wu3043pvx6" path="res://src/Scenes/Moneda.tscn" id="11_k86be"]
+[ext_resource type="AudioStream" uid="uid://bgu0xuh1nahqn" path="res://src/music/hardcore.mp3" id="12_1idd8"]
+[ext_resource type="PackedScene" uid="uid://cr1d5j4qa84fg" path="res://src/Scenes/corazones.tscn" id="13_6vo36"]
+[ext_resource type="PackedScene" uid="uid://616g6ytbyybf" path="res://src/Scenes/EnemyHealthUI.tscn" id="14_ylss6"]
+[ext_resource type="PackedScene" uid="uid://nk6bmh6dsqjh" path="res://MonedasUI.tscn" id="16_emped"]
+[ext_resource type="PackedScene" uid="uid://bkdd37pby7ys6" path="res://ControlesMovil.tscn" id="18_ushs2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8bdyq"]
+texture = ExtResource("1_20jtq")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gdj5g"]
+texture = ExtResource("2_cwntf")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_i406s"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_8bdyq")
+sources/1 = SubResource("TileSetAtlasSource_gdj5g")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_is5tu"]
+texture = ExtResource("3_fxlcd")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+17:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -2.5180216, -8, -2.6978807)
+18:1/0 = 0
+18:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -2.5180216, -8, -2.6978807)
+19:1/0 = 0
+19:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -2.5180216, -8, -2.6978807)
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+0:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:8/0 = 0
+1:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 1.0791531, -8, 1.2590122)
+2:8/0 = 0
+2:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+6:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:8/0 = 0
+7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:8/0 = 0
+8:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+0:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 1.7985878, -8, 1.7985878, 8, -8, 8, -8, -2.1583042)
+1:9/0 = 0
+2:9/0 = 0
+2:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1.978445, -8, 8, -8, 8, 8, -1.7985878, 8)
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+0:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:10/0 = 0
+1:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -1.6187286, 8, -1.6187286, 8, 8, -8, 8)
+2:10/0 = 0
+2:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6vo36"]
+texture = ExtResource("4_i406s")
+2:0/0 = 0
+7:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ylss6"]
+texture = ExtResource("5_is5tu")
+0:0/0 = 0
+0:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1idd8"]
+texture = ExtResource("6_a10u3")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1at5k"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_is5tu")
+sources/1 = SubResource("TileSetAtlasSource_6vo36")
+sources/2 = SubResource("TileSetAtlasSource_ylss6")
+sources/3 = SubResource("TileSetAtlasSource_1idd8")
+
+[node name="Level_3" type="Node2D"]
+script = ExtResource("1_6omsj")
+
+[node name="Mundo_3" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Mundo_3"]
+position = Vector2(237.50002, 131.99998)
+scale = Vector2(0.29752606, 0.24609374)
+texture = ExtResource("2_emped")
+
+[node name="Background" type="TileMapLayer" parent="Mundo_3"]
+visible = false
+tile_map_data = PackedByteArray("AAD/////AQAAAAAAAAD//wAAAQAAAAAAAAD//wEAAQAAAAAAAAD//wIAAQAAAAAAAAD//wMAAQAAAAAAAAD//wQAAQAAAAAAAAAAAP//AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAAQAAQAAAAAAAAABAP//AQAAAAAAAAABAAAAAQAAAAAAAAABAAEAAQAAAAAAAAABAAIAAQAAAAAAAAABAAMAAQAAAAAAAAABAAQAAQAAAAAAAAACAP//AQAAAAAAAAACAAAAAQAAAAAAAAACAAEAAQAAAAAAAAACAAIAAQAAAAAAAAACAAMAAQAAAAAAAAACAAQAAQAAAAAAAAADAP//AQAAAAAAAAADAAAAAQAAAAAAAAADAAEAAQAAAAAAAAADAAIAAQAAAAAAAAADAAMAAQAAAAAAAAADAAQAAQAAAAAAAAAEAP//AQAAAAAAAAAEAAAAAQAAAAAAAAAEAAEAAQAAAAAAAAAEAAIAAQAAAAAAAAAEAAMAAQAAAAAAAAAEAAQAAQAAAAAAAAAFAP//AQAAAAAAAAAFAAAAAQAAAAAAAAAFAAEAAQAAAAAAAAAFAAIAAQAAAAAAAAAFAAMAAQAAAAAAAAAFAAQAAQAAAAAAAAAGAP//AQAAAAAAAAAGAAAAAQAAAAAAAAAGAAEAAQAAAAAAAAAGAAIAAQAAAAAAAAAGAAMAAQAAAAAAAAAGAAQAAQAAAAAAAAAHAP//AQAAAAAAAAAHAAAAAQAAAAAAAAAHAAEAAQAAAAAAAAAHAAIAAQAAAAAAAAAHAAMAAQAAAAAAAAAHAAQAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_i406s")
+
+[node name="Foreground" type="TileMapLayer" parent="Mundo_3"]
+tile_map_data = PackedByteArray("AAAAAAEAAAAAAAkAAAAAAAIAAAAAAAkAAAAAAAMAAAAAAAkAAAAAAAQAAAAAAAkAAAAAAAUAAAAAAAkAAAAAAAYAAAAAAAkAAAAAAAcAAAAAAAkAAAAAAAgAAAAAAAkAAAAAAAkAAAAAAAkAAAAAAAoAAAAAAAkAAAAAAAsAAAAAAAkAAAAAAAwAAAAAAAkAAAAAAA0AAAAAAAkAAAAAAA4AAAAAAAkAAAAAAA8AAAAAAAkAAAAdAAEAAAACAAkAAAAdAAIAAAACAAkAAAAdAAMAAAACAAkAAAAdAAQAAAACAAkAAAAdAAUAAAACAAkAAAAdAAYAAAACAAkAAAAdAAcAAAACAAkAAAAdAAgAAAACAAkAAAAdAAkAAAACAAkAAAAdAAoAAAACAAkAAAAdAAsAAAACAAkAAAAdAAwAAAACAAkAAAAdAA0AAAACAAkAAAAdAA4AAAACAAkAAAAdAA8AAAACAAkAAAABAAAAAAABAAgAAAACAAAAAAABAAgAAAADAAAAAAABAAgAAAAEAAAAAAABAAgAAAAFAAAAAAABAAgAAAAGAAAAAAABAAgAAAAHAAAAAAABAAgAAAAIAAAAAAABAAgAAAAJAAAAAAABAAgAAAAKAAAAAAABAAgAAAALAAAAAAABAAgAAAAMAAAAAAABAAgAAAANAAAAAAABAAgAAAAOAAAAAAABAAgAAAAPAAAAAAABAAgAAAAQAAAAAAABAAgAAAARAAAAAAABAAgAAAASAAAAAAABAAgAAAATAAAAAAABAAgAAAAUAAAAAAABAAgAAAAVAAAAAAABAAgAAAAWAAAAAAABAAgAAAAXAAAAAAABAAgAAAAYAAAAAAABAAgAAAAZAAAAAAABAAgAAAAaAAAAAAABAAgAAAAbAAAAAAABAAgAAAAcAAAAAAABAAgAAAAAABAAAAAAAAoAAAAdABAAAAACAAoAAAAAAAAAAAAAAAgAAAAdAAAAAAACAAgAAAAcAAEAAwAAAAAAAAAKAAQAAQABAAoAAAALAAQAAQACAAoAAAAMAAQAAQADAAoAAAANAAQAAQAEAAoAAAASAAMAAQAHAAcAAAATAAMAAQAIAAcAAAAUAAMAAQAJAAcAAAAGAAMAAQAHAAEAAAAaAAMAAQACAAEAAAAbAA4AAgAAAAAAAAABABAAAAAGAAgAAAACABAAAAAHAAgAAAADABAAAAAHAAgAAAAEABAAAAAHAAgAAAAFABAAAAAHAAgAAAAGABAAAAAHAAgAAAAHAAwAAAARAAEAAAAHABAAAAAHAAgAAAAIAAwAAAATAAEAAAAIABAAAAAHAAgAAAAJABAAAAAHAAgAAAAKABAAAAAHAAgAAAALABAAAAAHAAgAAAAMABAAAAAHAAgAAAANABAAAAAHAAgAAAAOABAAAAAHAAgAAAAPABAAAAAHAAgAAAAQAA0AAAARAAEAAAAQABAAAAAHAAgAAAARAA0AAAATAAEAAAARABAAAAAHAAgAAAASABAAAAAHAAgAAAATABAAAAAHAAgAAAAUABAAAAAHAAgAAAAVABAAAAAHAAgAAAAWABAAAAAHAAgAAAAXABAAAAAHAAgAAAAYABAAAAAHAAgAAAAZABAAAAAHAAgAAAAaABAAAAAHAAgAAAAbAA8AAgAAAAEAAAAbABAAAAAHAAgAAAAcABAAAAAIAAgAAAA=")
+tile_set = SubResource("TileSet_1at5k")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("6_1at5k")]
+position = Vector2(249, 35)
+scale = Vector2(1.2, 1.2)
+escena_proyectil_enemigo = ExtResource("7_1at5k")
+escena_moneda = ExtResource("11_k86be")
+
+[node name="CharacterBody2D2" parent="." instance=ExtResource("7_a10u3")]
+position = Vector2(377, 66)
+scale = Vector2(1.2, 1.2)
+escena_proyectil_enemigo = ExtResource("7_1at5k")
+escena_moneda = ExtResource("11_k86be")
+
+[node name="CharacterBody2D3" parent="." instance=ExtResource("8_1idd8")]
+position = Vector2(195, 245.00002)
+scale = Vector2(1.2, 1.2)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("12_1idd8")
+volume_db = -15.429
+autoplay = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Corazones" parent="CanvasLayer" instance=ExtResource("13_6vo36")]
+offset_left = 381.0
+offset_top = 13.0
+offset_right = 418.0
+offset_bottom = 39.0
+
+[node name="EnemyHealthUI_Ave" parent="CanvasLayer" groups=["ui_ave"] instance=ExtResource("14_ylss6")]
+offset_left = 15.0
+offset_top = 14.0
+offset_right = 55.0
+offset_bottom = 54.0
+
+[node name="EnemyHealthUI_Murcielago" parent="CanvasLayer" groups=["ui_murcielago"] instance=ExtResource("14_ylss6")]
+offset_left = 61.0
+offset_top = 16.0
+offset_right = 101.0
+offset_bottom = 56.0
+
+[node name="MonedasUI" parent="CanvasLayer" instance=ExtResource("16_emped")]
+offset_left = 107.0
+offset_top = 12.0
+offset_right = 151.0
+offset_bottom = 44.0
+
+[node name="CanvasLayer" parent="CanvasLayer" instance=ExtResource("18_ushs2")]

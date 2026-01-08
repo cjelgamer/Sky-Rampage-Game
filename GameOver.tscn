@@ -1,0 +1,46 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxw75xteby3k8"]
+
+[ext_resource type="Script" uid="uid://c54l4c7aebhwy" path="res://GameOver.gd" id="1_40baj"]
+[ext_resource type="FontFile" uid="uid://db6lt8fhteavh" path="res://src/assets/pixel_gamer/PixelGamer-Regular.otf" id="2_a1htc"]
+
+[node name="GameOver" type="Control"]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_40baj")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.4249623, 0.4249623, 0.4249623, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_a1htc")
+theme_override_font_sizes/font_size = 8
+text = "PERDISTE"
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_a1htc")
+theme_override_font_sizes/font_size = 5
+text = "Reintentar"
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_a1htc")
+theme_override_font_sizes/font_size = 6
+text = "MENU"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_reintentar_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_menu_pressed"]

@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://nk6bmh6dsqjh"]
+
+[ext_resource type="Script" uid="uid://dcntga1ddk2vb" path="res://MonedasUI.gd" id="1_5f2qe"]
+[ext_resource type="Texture2D" uid="uid://cxjfg48r38iuq" path="res://src/assets/moneda.png" id="2_f4xt2"]
+
+[node name="MonedasUI" type="Control" groups=["monedas_ui"]]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_5f2qe")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 37.0
+offset_bottom = 32.0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_f4xt2")
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
